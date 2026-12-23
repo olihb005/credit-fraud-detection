@@ -36,7 +36,8 @@ Best settings found:
 - XGBoost: `max_depth=5`, `learning_rate=0.1`, `scale_pos_weight=10` (300 trees)
 - Neural network: hidden layers `(64, 32)`, `alpha=0.001`
 
-On this split, tuned XGBoost alone is the best model. The ensemble catches three more frauds than
+On this split, tuned XGBoost alone is the best model. It also had the best F1 on the validation set
+(0.859, against 0.831 for the ensemble), so it would have been picked before the test set was scored. The ensemble catches three more frauds than
 XGBoost but raises nearly twice as many false alarms, so it does not improve F1.
 
 This run used the OpenML copy of the data, which has no Time column. The full output is in
